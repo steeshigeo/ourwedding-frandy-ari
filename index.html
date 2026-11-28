@@ -609,9 +609,11 @@ if(AUDIO){au=new Audio(AUDIO);au.loop=true;mu.style.display='grid';
   au.onplay=()=>{mu.classList.add('playing');startHearts()};au.onpause=()=>{mu.classList.remove('playing');stopHearts()};}
 const hz=document.documentElement;
 let opened=false;
-const finishOpen=()=>{const g=document.getElementById('gate');g.classList.add('open');
+try{history.scrollRestoration='manual'}catch(e){}
+scrollTo(0,0);addEventListener('pageshow',e=>{if(e.persisted||document.getElementById('gate'))scrollTo(0,0)});
+const finishOpen=()=>{const g=document.getElementById('gate');scrollTo(0,0);g.classList.add('open');
   setTimeout(()=>hz.classList.add('kb'),2900);
-  setTimeout(()=>{hz.classList.remove('locked');g.remove()},4400)};
+  setTimeout(()=>{scrollTo(0,0);hz.classList.remove('locked');g.remove()},4400)};
 (function(){
  const stg=document.getElementById('stg'),bow=stg.querySelector('.bow'),belt=stg.querySelector('.belt'),svg=document.getElementById('pull'),pe=document.getElementById('pe'),pc=document.getElementById('pc'),ph=document.getElementById('ph');
  let started=false,drag=false,sx=0,sy=0,moved=0,dx=0,dy=0;
@@ -685,7 +687,7 @@ gv.addEventListener('click',openGift);
 gv.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift()}});
 
 /* ===== Wishes ===== */
-const WISHES_API="https://script.google.com/macros/s/AKfycbyYdYdDt1Uk6TSf8AyEet3MkhT9wyzTGiQFp5rwSH8LEsMKBvHMrSlFe1qYKZCjDqBsOw/exec";   /* tempel URL Web App Apps Script (…/exec) di sini agar ucapan tersimpan online di Google Sheet */
+const WISHES_API="";   /* tempel URL Web App Apps Script (…/exec) di sini agar ucapan tersimpan online di Google Sheet */
 const SNAP=[];
 const wl=document.getElementById('wl'),wn=document.getElementById('wn'),wm=document.getElementById('wm'),ws=document.getElementById('ws'),wmsg=document.getElementById('wmsg');
 let wishes=[],mine=[];
