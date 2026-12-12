@@ -533,6 +533,20 @@ html:not(.kb) .cover .names,html:not(.kb) .cover .date,html:not(.kb) .cover>.cap
 @keyframes spburst{0%{transform:translate(0,0) scale(.4);opacity:1}100%{transform:translate(var(--tx),var(--ty)) scale(1.15);opacity:0}}
 .bow.pulling{will-change:transform}
 .ti h4{margin:0 0 6px;font:italic 500 23px/28px "Cormorant Garamond",Georgia,serif;color:#e2c887;letter-spacing:.01em}
+.addr{top:71.5%}
+.addr em{font-size:12.5px}
+.addr b{font-size:19px}
+.addr .sorry{display:block;margin:3px auto 0;max-width:92%;font:italic 400 8px/1.25 Jost,sans-serif;color:#7a6232}
+.cpt{margin:26px auto 0;max-width:330px}
+.cps-s{display:block;margin-bottom:12px;font:italic 500 19px/1.4 "Cormorant Garamond",Georgia,serif;color:#8b6f35}
+.cps{margin:0;font:italic 400 19px/1.55 "Cormorant Garamond",Georgia,serif;color:#2a3150}
+.role{display:block;margin-bottom:22px}
+.rsvp{margin:14px 0 2px;text-align:center}
+.rsl{display:block;margin-bottom:9px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.rsb{display:flex;gap:8px}
+.rv{flex:1;font:500 12px/1 Jost,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:14px 8px;border-radius:999px;border:1px solid rgba(194,162,101,.55);background:transparent;color:var(--ivory);cursor:pointer;transition:all .3s}
+.rv.on{background:linear-gradient(135deg,#ecd493,#b8964f);color:#0a1730;border-color:transparent}
+.rv[disabled]{opacity:.6}
 </style>
 </head>
 <body>
@@ -548,7 +562,7 @@ html:not(.kb) .cover .names,html:not(.kb) .cover .date,html:not(.kb) .cover>.cap
 <div class="back"></div>
 <div class="ltr"><span class="cap">The Wedding of</span><div class="nm">Frandy <i>&amp;</i> Ari</div><svg class="hh" viewBox="0 0 24 24"><use href="#hrt"/></svg><span class="dt">25 · 12 · 2026</span></div>
 <div class="pk"><i class="pl"></i><i class="pr"></i><i class="pb"></i></div>
-<div class="addr"><em>Yth. Bapak/Ibu/Saudara/i</em><b id="gname">Tamu Undangan</b></div>
+<div class="addr"><em>Yth. Bapak/Ibu/Saudara/i</em><b id="gname">Tamu Undangan</b><span class="sorry">*Mohon maaf jika ada kesalahan dalam penulisan nama / gelar.</span></div>
 <div class="flapw"><i class="fo"></i><i class="fi"></i></div>
 <div class="belt"><span class="bt l">TARIK</span><span class="bt r">PITA</span></div><svg class="bow" viewBox="0 0 120 92"><defs><linearGradient id="sat" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a5a9c"/><stop offset=".5" stop-color="#16294f"/><stop offset="1" stop-color="#2f4d8a"/></linearGradient></defs><path d="M60 48C50 60 42 76 30 88L44 83L50 90C56 76 60 62 62 52Z" fill="url(#sat)"/><path d="M60 48C70 60 78 76 90 88L76 83L70 90C64 76 60 62 58 52Z" fill="url(#sat)"/><path d="M60 44C42 22 14 8 8 27C4 41 30 56 60 47Z" fill="url(#sat)" stroke="#d6ac60" stroke-width=".8"/><path d="M60 44C78 22 106 8 112 27C116 41 90 56 60 47Z" fill="url(#sat)" stroke="#d6ac60" stroke-width=".8"/><path d="M56 42C42 30 26 22 16 28M64 42C78 30 94 22 104 28" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="1.4" stroke-linecap="round"/><rect x="52" y="37" width="16" height="19" rx="7" fill="url(#sat)" stroke="#d6ac60" stroke-width=".8"/><use href="#hrt" transform="translate(53 56) scale(.58)" fill="#e2c887"/></svg>
 </div>
@@ -571,15 +585,18 @@ html:not(.kb) .cover .names,html:not(.kb) .cover .date,html:not(.kb) .cover>.cap
 </section>
 
 <section class="couple"><div class="fx" data-k="bf,rise"></div><svg class="gl top" viewBox="0 0 480 110"><use href="#garland"/></svg><svg class="gl bot" viewBox="0 0 480 110"><use href="#garland"/></svg>
-  <span class="cap r">Mempelai</span><div class="hd r"><svg class="hh" viewBox="0 0 24 24"><use href="#hrt"/></svg></div>
+  <span class="cap r">Mempelai</span><h2 class="r">Groom &amp; Bride</h2><div class="hd r"><svg class="hh" viewBox="0 0 24 24"><use href="#hrt"/></svg></div>
+  <div class="cpt r"><span class="cps-s">Assalamu’alaikum Warahmatullahi Wabarakatuh</span><p class="cps">Maha Suci Allah yang telah menciptakan makhluk-Nya berpasang-pasangan. Ya Allah semoga ridho-Mu tercurah mengiringi pernikahan kami.</p></div>
   <div class="mem r">
+    <span class="cap role">The Groom</span>
     <div class="arch"><img data-img="p8" alt="Frandy Putra" style="object-position:50% 25%"></div>
-    <h3>Frandy Putra</h3><span class="nick">(<b>Frans</b>)</span><div class="par"><small>Putra dari</small><span>Bapak Supangat</span> &amp; <span>Ibu Katiyah</span></div>
+    <h3>Frandy Putra</h3><span class="nick">(<b>Frans</b>)</span><div class="par"><small>Putra Kedua dari</small><span>Bapak Supangat</span> &amp; <span>Ibu Katiyah</span></div>
   </div>
   <div class="amp r">&amp;</div>
   <div class="mem r" style="margin-top:40px">
+    <span class="cap role">The Bride</span>
     <div class="arch"><img data-img="p7" alt="Ari Retno Ambarwati" style="object-position:50% 24%"></div>
-    <h3>Ari Retno Ambarwati</h3><span class="nick">(<b>Ara</b>)</span><div class="par"><small>Putri dari</small><span>Alm. Bapak Rachmad S. Rahardjo</span> &amp; <span>Ibu Dwi Widayanti Meiliana</span></div>
+    <h3>Ari Retno Ambarwati</h3><span class="nick">(<b>Ara</b>)</span><div class="par"><small>Putri Kedua dari</small><span>Alm. Bapak Rachmad S. Rahardjo</span> &amp; <span>Ibu Dwi Widayanti Meiliana</span></div>
   </div>
 </section>
 
@@ -647,6 +664,7 @@ html:not(.kb) .cover .names,html:not(.kb) .cover .date,html:not(.kb) .cover>.cap
   <p class="wlead r">Tuliskan doa dan ucapan terbaik untuk kami berdua.</p>
   <div class="wf r">
     <input id="wn" maxlength="40" placeholder="Nama Anda" aria-label="Nama Anda">
+    <div class="rsvp"><span class="rsl">Konfirmasi Kehadiran</span><div class="rsb"><button class="rv" data-v="Hadir">Hadir</button><button class="rv" data-v="Tidak Hadir">Tidak Bisa Hadir</button></div></div>
     <textarea id="wm" maxlength="400" rows="4" placeholder="Tulis ucapan &amp; doa untuk kami…" aria-label="Ucapan dan doa"></textarea>
     <div class="wrow"><span id="wc">0/400</span><button class="btn" id="ws">Kirim Ucapan</button></div>
     <div id="wmsg" role="status"></div>
@@ -812,7 +830,7 @@ async function loadWishes(first){
   if(WISHES_API){
     try{const c=new AbortController(),to=setTimeout(()=>c.abort(),9000);
       const r=await fetch(WISHES_API+(WISHES_API.includes('?')?'&':'?')+'action=list&t='+Date.now(),{signal:c.signal});clearTimeout(to);
-      const j=await r.json();wishes=(j.wishes||[]).slice(0,100)}catch(e){if(first)wishes=SNAP.slice()}
+      const j=await r.json();wishes=(j.wishes||[]).filter(x=>!/^\[RSVP\]/.test(String(x.ucapan||''))).slice(0,100)}catch(e){if(first)wishes=SNAP.slice()}
   }else if(first){
     try{wishes=JSON.parse(localStorage.getItem('wishes_v1')||'null')||SNAP.slice()}catch(e){wishes=SNAP.slice()}
     wmsg.textContent='Pratinjau: ucapan tersimpan di perangkat ini saja.';
@@ -900,6 +918,24 @@ function stopHearts(){clearInterval(mhT);mhT=null}
   }catch(err){if(err&&err.name==='AbortError')label='Simpan QRIS';else{label='Tekan lama gambar';lb.firstElementChild.src=IMGS.qrfull;lb.classList.add('on')}}
   sv.textContent=label;setTimeout(()=>sv.textContent='Simpan QRIS',2600)});
 })();
+/* RSVP: tersimpan privat di Google Sheet, tidak tampil di daftar ucapan */
+(function(){const bs=[...document.querySelectorAll('.rv')];let cur='';try{cur=localStorage.getItem('rsvp_v1')||''}catch(e){}
+ const mark=v=>bs.forEach(b=>b.classList.toggle('on',b.dataset.v===v));mark(cur);
+ bs.forEach(b=>b.addEventListener('click',async()=>{const v=b.dataset.v,nama=wn.value.trim().slice(0,40);
+  if(!nama){wmsg.textContent='Mohon isi nama Anda terlebih dahulu.';wn.focus();return}
+  bs.forEach(x=>x.disabled=true);wmsg.textContent='';
+  const w={type:'rsvp',nama,hadir:v,ucapan:'[RSVP] '+v,waktu:new Date().toISOString()};
+  try{if(WISHES_API)await fetch(WISHES_API,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(w)});
+   cur=v;try{localStorage.setItem('rsvp_v1',v)}catch(e){}mark(v);
+   wmsg.textContent=v==='Hadir'?'Terima kasih, kehadiran Anda sudah kami catat ♥':'Terima kasih sudah memberi kabar. Doa Anda sangat berarti bagi kami ♥'}
+  catch(e){wmsg.textContent='Konfirmasi belum terkirim. Coba lagi sebentar lagi.'}
+  bs.forEach(x=>x.disabled=false)}))})();
+/* musik: jeda saat tab/browser tidak dibuka, lanjut saat dibuka lagi */
+(function(){let was=false;
+ document.addEventListener('visibilitychange',()=>{if(typeof au==='undefined'||!au)return;
+  if(document.hidden){if(!au.paused){was=true;au.pause()}}else if(was){was=false;au.play().catch(()=>{})}});
+ addEventListener('pagehide',()=>{if(au&&!au.paused){was=true;au.pause()}});
+ addEventListener('pageshow',()=>{if(was&&au){was=false;au.play().catch(()=>{})}})})();
 </script>
 </body>
 </html>
